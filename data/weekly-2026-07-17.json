@@ -1,0 +1,109 @@
+{
+  "edition": "2026-07-17",
+  "captured_at": "2026-07-17T01:02:49+08:00",
+  "source_url": "https://github.com/trending?since=weekly",
+  "scope": "GitHub Trending weekly page candidates, re-ranked by displayed stars this week",
+  "candidate_count": 20,
+  "repos": [
+    {
+      "owner": "OpenCut-app",
+      "name": "OpenCut",
+      "url": "https://github.com/OpenCut-app/OpenCut",
+      "language": "TypeScript",
+      "description": "The open-source CapCut alternative",
+      "stars_total": 73724,
+      "stars_week": 8702,
+      "rank": 1
+    },
+    {
+      "owner": "iOfficeAI",
+      "name": "OfficeCLI",
+      "url": "https://github.com/iOfficeAI/OfficeCLI",
+      "language": "C#",
+      "description": "OfficeCLI is the first and best Office suite purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
+      "stars_total": 18266,
+      "stars_week": 6374,
+      "rank": 2
+    },
+    {
+      "owner": "stablyai",
+      "name": "orca",
+      "url": "https://github.com/stablyai/orca",
+      "language": "TypeScript",
+      "description": "Orca is the ADE for working with a fleet of parallel agents. Run any coding agent with your own subscription. Available on desktop and mobile.",
+      "stars_total": 20508,
+      "stars_week": 5777,
+      "rank": 3
+    },
+    {
+      "owner": "Shubhamsaboo",
+      "name": "awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "language": "Python",
+      "description": "100+ AI Agent & RAG apps you can actually run — clone, customize, ship.",
+      "stars_total": 122626,
+      "stars_week": 4902,
+      "rank": 4
+    },
+    {
+      "owner": "HKUDS",
+      "name": "Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "language": "Python",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "stars_total": 24253,
+      "stars_week": 4802,
+      "rank": 5
+    },
+    {
+      "owner": "diegosouzapw",
+      "name": "OmniRoute",
+      "url": "https://github.com/diegosouzapw/OmniRoute",
+      "language": "TypeScript",
+      "description": "Never stop coding. Free AI gateway: one endpoint, 231+ providers (50+ free), connect Claude Code, Codex, Cursor, Cline & Copilot to FREE Claude/GPT/Gemini. RTK+Caveman stacked compression saves 15-95% tokens, smart auto-fallback, MCP/A2A, multimodal APIs, Desktop/PWA.",
+      "stars_total": 17991,
+      "stars_week": 4149,
+      "rank": 6
+    },
+    {
+      "owner": "Nutlope",
+      "name": "hallmark",
+      "url": "https://github.com/Nutlope/hallmark",
+      "language": "CSS",
+      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "stars_total": 10465,
+      "stars_week": 3551,
+      "rank": 7
+    },
+    {
+      "owner": "ogulcancelik",
+      "name": "herdr",
+      "url": "https://github.com/ogulcancelik/herdr",
+      "language": "Rust",
+      "description": "agent multiplexer that lives in your terminal.",
+      "stars_total": 17125,
+      "stars_week": 2636,
+      "rank": 8
+    },
+    {
+      "owner": "pbakaus",
+      "name": "impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "language": "JavaScript",
+      "description": "The design language that makes your AI harness better at design.",
+      "stars_total": 47294,
+      "stars_week": 2428,
+      "rank": 9
+    },
+    {
+      "owner": "wonderwhy-er",
+      "name": "DesktopCommanderMCP",
+      "url": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
+      "language": "TypeScript",
+      "description": "This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities",
+      "stars_total": 8402,
+      "stars_week": 2055,
+      "rank": 10
+    }
+  ]
+}

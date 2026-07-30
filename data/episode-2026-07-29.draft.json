@@ -1,0 +1,363 @@
+{
+  "edition": "2026-07-29",
+  "status": "needs_editorial_and_asset_review",
+  "source": "data/weekly-2026-07-29.json",
+  "fps": 30,
+  "target_duration_seconds": [
+    170,
+    180
+  ],
+  "voice": {
+    "provider": "edge",
+    "name": "zh-CN-XiaoxiaoNeural",
+    "rate": "+4%",
+    "pitch": "+0Hz",
+    "status": "temporary; replace with approved local brand voice"
+  },
+  "quality_gates": [
+    "880-930 spoken characters maximum",
+    "real product evidence for every repository",
+    "no repeated sentence openings",
+    "no 不是 A 而是 B, 不等于, 说白了, 真正, 本质上 phrasing",
+    "one mid-video attention reset",
+    "preview approval before full render"
+  ],
+  "segments": [
+    {
+      "id": "hook",
+      "kind": "spoken",
+      "spoken": "",
+      "editorial_prompt": "Use the strongest anomaly in the ranking as an 8-12 second cold open.",
+      "onscreen": []
+    },
+    {
+      "id": "scope",
+      "kind": "silent",
+      "fixed_seconds": 1.8,
+      "onscreen": [
+        "GitHub Trending",
+        "THIS WEEK"
+      ]
+    },
+    {
+      "id": "rank_10",
+      "kind": "spoken",
+      "project": {
+        "owner": "alibaba",
+        "name": "open-code-review",
+        "url": "https://github.com/alibaba/open-code-review",
+        "language": "Go",
+        "description": "Open-source & free — Battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in fine-tuned ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "stars_total": 15724,
+        "stars_week": 4672,
+        "rank": 10
+      },
+      "layout": "before-after",
+      "spoken": "",
+      "headline": "",
+      "verdict": "",
+      "onscreen": [
+        "#10",
+        "OPEN-CODE-REVIEW",
+        "+4,672"
+      ],
+      "asset_requirements": [
+        "one official product screenshot, GIF or MP4",
+        "one backup official asset",
+        "repository license and source URL"
+      ],
+      "editorial_prompt": "Write pain -> evidence -> judgment. Do not read the README or exact stars aloud.",
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "rank_09",
+      "kind": "spoken",
+      "project": {
+        "owner": "citrolabs",
+        "name": "ego-lite",
+        "url": "https://github.com/citrolabs/ego-lite",
+        "language": "JavaScript",
+        "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+        "stars_total": 5847,
+        "stars_week": 4904,
+        "rank": 9
+      },
+      "layout": "terminal-demo",
+      "spoken": "",
+      "headline": "",
+      "verdict": "",
+      "onscreen": [
+        "#09",
+        "EGO-LITE",
+        "+4,904"
+      ],
+      "asset_requirements": [
+        "one official product screenshot, GIF or MP4",
+        "one backup official asset",
+        "repository license and source URL"
+      ],
+      "editorial_prompt": "Write pain -> evidence -> judgment. Do not read the README or exact stars aloud.",
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "rank_08",
+      "kind": "spoken",
+      "project": {
+        "owner": "ruvnet",
+        "name": "RuView",
+        "url": "https://github.com/ruvnet/RuView",
+        "language": "Rust",
+        "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+        "stars_total": 87426,
+        "stars_week": 5026,
+        "rank": 8
+      },
+      "layout": "case-mosaic",
+      "spoken": "",
+      "headline": "",
+      "verdict": "",
+      "onscreen": [
+        "#08",
+        "RUVIEW",
+        "+5,026"
+      ],
+      "asset_requirements": [
+        "one official product screenshot, GIF or MP4",
+        "one backup official asset",
+        "repository license and source URL"
+      ],
+      "editorial_prompt": "Write pain -> evidence -> judgment. Do not read the README or exact stars aloud.",
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "rank_07",
+      "kind": "spoken",
+      "project": {
+        "owner": "earendil-works",
+        "name": "pi",
+        "url": "https://github.com/earendil-works/pi",
+        "language": "TypeScript",
+        "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+        "stars_total": 80156,
+        "stars_week": 5244,
+        "rank": 7
+      },
+      "layout": "data-pipeline",
+      "spoken": "",
+      "headline": "",
+      "verdict": "",
+      "onscreen": [
+        "#07",
+        "PI",
+        "+5,244"
+      ],
+      "asset_requirements": [
+        "one official product screenshot, GIF or MP4",
+        "one backup official asset",
+        "repository license and source URL"
+      ],
+      "editorial_prompt": "Write pain -> evidence -> judgment. Do not read the README or exact stars aloud.",
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "rank_06",
+      "kind": "spoken",
+      "project": {
+        "owner": "ayghri",
+        "name": "i-have-adhd",
+        "url": "https://github.com/ayghri/i-have-adhd",
+        "language": "Python",
+        "description": "A skill for your coding agent to stop it from burying the answer. ADHD-friendly output.",
+        "stars_total": 13243,
+        "stars_week": 6156,
+        "rank": 6
+      },
+      "layout": "routing-map",
+      "spoken": "",
+      "headline": "",
+      "verdict": "",
+      "onscreen": [
+        "#06",
+        "I-HAVE-ADHD",
+        "+6,156"
+      ],
+      "asset_requirements": [
+        "one official product screenshot, GIF or MP4",
+        "one backup official asset",
+        "repository license and source URL"
+      ],
+      "editorial_prompt": "Write pain -> evidence -> judgment. Do not read the README or exact stars aloud.",
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "mid_reset",
+      "kind": "spoken",
+      "spoken": "",
+      "editorial_prompt": "Reset attention and state the week's emerging pattern in one short judgment.",
+      "onscreen": [
+        "TOP 5"
+      ],
+      "tail_seconds": 0.35
+    },
+    {
+      "id": "rank_05",
+      "kind": "spoken",
+      "project": {
+        "owner": "diegosouzapw",
+        "name": "OmniRoute",
+        "url": "https://github.com/diegosouzapw/OmniRoute",
+        "language": "TypeScript",
+        "description": "Never stop coding. Free MIT AI gateway: one endpoint, 290+ providers (90+ free), 500+ models — Kimi, Claude, GPT, OpenAI, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 500+ contributors",
+        "stars_total": 33727,
+        "stars_week": 10028,
+        "rank": 5
+      },
+      "layout": "privacy-transcript",
+      "spoken": "",
+      "headline": "",
+      "verdict": "",
+      "onscreen": [
+        "#05",
+        "OMNIROUTE",
+        "+10,028"
+      ],
+      "asset_requirements": [
+        "one official product screenshot, GIF or MP4",
+        "one backup official asset",
+        "repository license and source URL"
+      ],
+      "editorial_prompt": "Write pain -> evidence -> judgment. Do not read the README or exact stars aloud.",
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "rank_04",
+      "kind": "spoken",
+      "project": {
+        "owner": "bojieli",
+        "name": "ai-agent-book",
+        "url": "https://github.com/bojieli/ai-agent-book",
+        "language": "Python",
+        "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
+        "stars_total": 25856,
+        "stars_week": 10637,
+        "rank": 4
+      },
+      "layout": "parallel-worktrees",
+      "spoken": "",
+      "headline": "",
+      "verdict": "",
+      "onscreen": [
+        "#04",
+        "AI-AGENT-BOOK",
+        "+10,637"
+      ],
+      "asset_requirements": [
+        "one official product screenshot, GIF or MP4",
+        "one backup official asset",
+        "repository license and source URL"
+      ],
+      "editorial_prompt": "Write pain -> evidence -> judgment. Do not read the README or exact stars aloud.",
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "rank_03",
+      "kind": "spoken",
+      "project": {
+        "owner": "koala73",
+        "name": "worldmonitor",
+        "url": "https://github.com/koala73/worldmonitor",
+        "language": "TypeScript",
+        "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
+        "stars_total": 76292,
+        "stars_week": 12173,
+        "rank": 3
+      },
+      "layout": "document-triptych",
+      "spoken": "",
+      "headline": "",
+      "verdict": "",
+      "onscreen": [
+        "#03",
+        "WORLDMONITOR",
+        "+12,173"
+      ],
+      "asset_requirements": [
+        "one official product screenshot, GIF or MP4",
+        "one backup official asset",
+        "repository license and source URL"
+      ],
+      "editorial_prompt": "Write pain -> evidence -> judgment. Do not read the README or exact stars aloud.",
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "rank_02",
+      "kind": "spoken",
+      "project": {
+        "owner": "mattpocock",
+        "name": "skills",
+        "url": "https://github.com/mattpocock/skills",
+        "language": "Shell",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "stars_total": 193965,
+        "stars_week": 12794,
+        "rank": 2
+      },
+      "layout": "editor-timeline",
+      "spoken": "",
+      "headline": "",
+      "verdict": "",
+      "onscreen": [
+        "#02",
+        "SKILLS",
+        "+12,794"
+      ],
+      "asset_requirements": [
+        "one official product screenshot, GIF or MP4",
+        "one backup official asset",
+        "repository license and source URL"
+      ],
+      "editorial_prompt": "Write pain -> evidence -> judgment. Do not read the README or exact stars aloud.",
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "rank_01",
+      "kind": "spoken",
+      "project": {
+        "owner": "block",
+        "name": "buzz",
+        "url": "https://github.com/block/buzz",
+        "language": "Rust",
+        "description": "A hive mind communication platform",
+        "stars_total": 16374,
+        "stars_week": 15046,
+        "rank": 1
+      },
+      "layout": "workflow-funnel",
+      "spoken": "",
+      "headline": "",
+      "verdict": "",
+      "onscreen": [
+        "#01",
+        "BUZZ",
+        "+15,046"
+      ],
+      "asset_requirements": [
+        "one official product screenshot, GIF or MP4",
+        "one backup official asset",
+        "repository license and source URL"
+      ],
+      "editorial_prompt": "Write pain -> evidence -> judgment. Do not read the README or exact stars aloud.",
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "outro",
+      "kind": "spoken",
+      "spoken": "",
+      "editorial_prompt": "Conclude with one specific trend and promise a real test next week.",
+      "onscreen": [
+        "NEXT WEEK · REAL TEST"
+      ],
+      "tail_seconds": 0.8
+    }
+  ]
+}

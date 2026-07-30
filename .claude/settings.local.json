@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(xargs -I{} du -b {})",
+      "Bash(git:*)",
+      "Bash(powershell -ExecutionPolicy Bypass -File scripts/doctor.ps1)",
+      "Bash(powershell -ExecutionPolicy Bypass -File scripts/run_weekly.ps1 -Phase Prepare -Edition 2026-07-17 2>&1)",
+      "Bash(python:*)"
+    ]
+  }
+}

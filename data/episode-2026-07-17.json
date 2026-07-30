@@ -1,0 +1,110 @@
+{
+  "edition": "2026-07-17",
+  "fps": 30,
+  "voice": {
+    "provider": "edge",
+    "name": "zh-CN-XiaoxiaoNeural",
+    "rate": "+4%",
+    "pitch": "+0Hz",
+    "note": "用户指定的女声 A；正式品牌声线仍应通过本地盲听门"
+  },
+  "segments": [
+    {
+      "id": "hook",
+      "kind": "spoken",
+      "spoken": "本周冠军易主。一个开源视频剪辑器七天增星八千七百，把上周的求职流水线挤下宝座。三分钟，从第十名一路看到冠军。",
+      "onscreen": ["CHAMPION CHANGE", "+8,702 / 7 DAYS"],
+      "tail_seconds": 0.4
+    },
+    {
+      "id": "scope",
+      "kind": "silent",
+      "fixed_seconds": 1.8,
+      "onscreen": ["GitHub Trending", "THIS WEEK"]
+    },
+    {
+      "id": "desktop_commander",
+      "kind": "spoken",
+      "spoken": "第十名 DesktopCommanderMCP。它给 Claude 提供终端控制、文件搜索和差异编辑能力。MCP 协议让 AI 助手在对话中直接执行系统命令和修改文件。",
+      "onscreen": ["#10", "DESKTOPCOMMANDERMCP", "+2,055", "TERMINAL · FILES · DIFF EDIT"],
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "impeccable",
+      "kind": "spoken",
+      "spoken": "第九名 Impeccable。一套面向 AI 编码工具的设计语言，提供组件规范、间距系统和配色方案。注入后，AI 生成的界面能规避常见的视觉瑕疵和排版错位。",
+      "onscreen": ["#09", "IMPECCABLE", "+2,428", "DESIGN LANGUAGE FOR AI"],
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "herdr",
+      "kind": "spoken",
+      "spoken": "第八名 herdr。终端里的 Agent 多路复用器。一个界面同时运行多个 AI 编码助手，分别指派任务，合并查看输出。适合并行推进多个功能分支的开发。",
+      "onscreen": ["#08", "HERDR", "+2,636", "AGENT MULTIPLEXER"],
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "hallmark",
+      "kind": "spoken",
+      "spoken": "第七名 Hallmark。反 AI 味的设计技能，适配 Claude Code、Cursor 和 Codex。注入后，AI 生成的页面会规避模板腔和塑料感，产出更接近人工打磨的视觉细节。",
+      "onscreen": ["#07", "HALLMARK", "+3,551", "ANTI-AI-SLOP DESIGN"],
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "omniroute",
+      "kind": "spoken",
+      "spoken": "第六名 OmniRoute。一个端点接入两百多家模型供应商。Claude Code、Codex 和 Cursor 共用一套配置，支持自动故障转移和上下文压缩。",
+      "onscreen": ["#06", "OMNIROUTE", "+4,149", "ONE GATEWAY · 231+ PROVIDERS"],
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "mid_reset",
+      "kind": "spoken",
+      "spoken": "前五名开始。接下来的项目集中在视频剪辑、Office 文件、并行编码和可运行示例。",
+      "onscreen": ["TOP 5", "VIDEO · OFFICE · PARALLEL · RAG"],
+      "tail_seconds": 0.35
+    },
+    {
+      "id": "vibe_trading",
+      "kind": "spoken",
+      "spoken": "第五名 Vibe Trading。行情数据、技术分析和回测做成 Agent 可以调用的工具链。提供 API 和 MCP 接口，用于验证交易策略。研究归研究，收益看市场。",
+      "onscreen": ["#05", "VIBE TRADING", "+4,802", "DATA -> ANALYSIS -> BACKTEST"],
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "awesome_llm_apps",
+      "kind": "spoken",
+      "spoken": "第四名 Awesome LLM Apps。仓库收录上百个可以直接运行的 Agent 和 RAG 项目，包含代码、依赖和启动方法。制作原型时从相近案例开始修改。",
+      "onscreen": ["#04", "AWESOME LLM APPS", "+4,902", "100+ RUNNABLE EXAMPLES"],
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "orca",
+      "kind": "spoken",
+      "spoken": "第三名 Orca。为每个编码 Agent 创建独立的 Git 工作区，在一个界面查看状态、比较差异和审阅结果。多个编码任务可以同时推进，互不干扰。",
+      "onscreen": ["#03", "ORCA", "+5,777", "ISOLATED WORKTREES"],
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "officecli",
+      "kind": "spoken",
+      "spoken": "第二名 OfficeCLI。通过独立程序读写 Word、Excel 和 PowerPoint，结果渲染成图片做版式检查。单文件运行，无需安装 Office。",
+      "onscreen": ["#02", "OFFICECLI", "+6,374", "NO OFFICE REQUIRED"],
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "opencut",
+      "kind": "spoken",
+      "spoken": "第一名 OpenCut。开源的 CapCut 替代品，七天增星八千七百零二。正在开发网页、桌面和移动端版本，新架构计划加入插件和无头批量渲染。",
+      "onscreen": ["#01", "OPENCUT", "+8,702", "WEB · DESKTOP · MOBILE"],
+      "tail_seconds": 0.4
+    },
+    {
+      "id": "outro",
+      "kind": "spoken",
+      "spoken": "这周的趋势很清楚：AI 工具从单点能力走向可组合的工作流。下周我会挑一个项目做完整实测。关注我，继续更新。",
+      "onscreen": ["THIS WEEK", "10 PROJECTS", "NEXT WEEK · REAL TEST"],
+      "tail_seconds": 0.8
+    }
+  ]
+}
