@@ -1,0 +1,443 @@
+{
+  "edition": "2026-07-31",
+  "fps": 30,
+  "voice": {
+    "provider": "edge",
+    "name": "zh-CN-XiaoxiaoNeural",
+    "rate": "+4%",
+    "pitch": "+0Hz",
+    "note": "用户确认沿用女声 A；正式品牌声线仍应通过本地盲听门"
+  },
+  "segments": [
+    {
+      "id": "intro",
+      "kind": "spoken",
+      "spoken": "这周 GitHub 周榜前十，八个都围着 AI Agent 转，从团队协作到直接用你的浏览器。从第十名往前数。",
+      "onscreen": [
+        "GITHUB TRENDING",
+        "THIS WEEK",
+        "10 PROJECTS"
+      ],
+      "visual": {
+        "layout": "intro",
+        "accent": "acid",
+        "section": "GH / WEEKLY SIGNAL"
+      },
+      "tail_seconds": 0.35
+    },
+    {
+      "id": "rank_10",
+      "kind": "spoken",
+      "spoken": "第十名 book-to-skill。整本技术书塞进模型太烧 token，它把 PDF、EPUB 编译成结构化技能文件，核心常驻、章节按需加载，实测省二十到五十倍。",
+      "onscreen": [
+        "#10",
+        "BOOK-TO-SKILL",
+        "+3,094"
+      ],
+      "visual": {
+        "layout": "cards",
+        "accent": "acid",
+        "section": "10 / KNOWLEDGE",
+        "rank": "#10",
+        "name": "BOOK-TO-SKILL",
+        "repo": "virgiliojr94/book-to-skill",
+        "stars": "+3,094",
+        "title": "把技术书编译成\n随用随取的技能。",
+        "logo": "assets-0731/book-to-skill/logo.png",
+        "cards": [
+          [
+            "输入",
+            "PDF · EPUB · DOCX"
+          ],
+          [
+            "产出",
+            "结构化 SKILL.md"
+          ],
+          [
+            "省 TOKEN",
+            "24–51×"
+          ]
+        ],
+        "tags": [
+          "按需加载章节",
+          "MIT",
+          "本地转换"
+        ],
+        "note": "README 无产品截图 · 以官方事实卡呈现"
+      },
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "rank_09",
+      "kind": "spoken",
+      "spoken": "第九名 ego-lite。让 Agent 跑浏览器，最烦登录带不过去、还抢标签页。它自己就是浏览器，迁移 Chrome 后直接用你的登录状态跑完多步操作。只支持 macOS。",
+      "onscreen": [
+        "#09",
+        "EGO-LITE",
+        "+4,863"
+      ],
+      "visual": {
+        "layout": "media",
+        "accent": "blue",
+        "section": "09 / BROWSER",
+        "rank": "#09",
+        "name": "EGO-LITE",
+        "repo": "citrolabs/ego-lite",
+        "stars": "+4,863",
+        "title": "Agent 直接用\n你的浏览器。",
+        "media": {
+          "type": "video",
+          "src": "assets-0731/ego-lite/demo.mp4",
+          "label": "EGO LITE · OFFICIAL DEMO"
+        },
+        "tags": [
+          "继承登录状态",
+          "独立空间",
+          "macOS ONLY"
+        ]
+      },
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "rank_08",
+      "kind": "spoken",
+      "spoken": "第八名 open-code-review。阿里内部用了两年的代码评审开源了。选文件、定位行号用确定性代码写死，判断留给模型，官方测试 token 只花九分之一，也直说漏报更多。",
+      "onscreen": [
+        "#08",
+        "OPEN-CODE-REVIEW",
+        "+4,875"
+      ],
+      "visual": {
+        "layout": "media",
+        "accent": "orange",
+        "section": "08 / REVIEW",
+        "rank": "#08",
+        "name": "OPEN-CODE-REVIEW",
+        "repo": "alibaba/open-code-review",
+        "stars": "+4,875",
+        "title": "阿里内部两年的\n代码评审，开源了。",
+        "media": {
+          "type": "image",
+          "src": "assets-0731/open-code-review/providers.jpg",
+          "label": "OPEN CODE REVIEW · OFFICIAL UI",
+          "pos": "top"
+        },
+        "tags": [
+          "确定性 + AGENT",
+          "TOKEN 省 9×",
+          "APACHE-2.0"
+        ]
+      },
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "rank_07",
+      "kind": "spoken",
+      "spoken": "第七名 pi。换个模型厂商就得重写一堆适配。它把统一接口、Agent 运行时、终端界面、编码 Agent 拆成四个独立包，还把没有权限系统写进文档，给出三套沙箱方案。",
+      "onscreen": [
+        "#07",
+        "PI",
+        "+4,979"
+      ],
+      "visual": {
+        "layout": "cards",
+        "accent": "acid",
+        "section": "07 / TOOLKIT",
+        "rank": "#07",
+        "name": "PI",
+        "repo": "earendil-works/pi",
+        "stars": "+4,979",
+        "title": "一套 Agent 工具箱，\n四个独立包。",
+        "logo": "assets-0731/pi/exy.png",
+        "cards": [
+          [
+            "pi-ai",
+            "统一 LLM 接口"
+          ],
+          [
+            "pi-agent-core",
+            "Agent 运行时"
+          ],
+          [
+            "pi-tui",
+            "终端界面"
+          ],
+          [
+            "pi-coding-agent",
+            "编码 CLI"
+          ]
+        ],
+        "tags": [
+          "三套沙箱方案",
+          "依赖锁死版本",
+          "MIT"
+        ],
+        "note": "官方演示在 pi.dev · 此处以事实卡呈现"
+      },
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "rank_06",
+      "kind": "spoken",
+      "spoken": "第六名 i-have-adhd。嫌 AI 先寒暄、答案埋在第三段？这个插件用十条硬规则逼它先给命令、步骤全编号、砍掉客套，一行命令装进 Claude Code 或 Codex。",
+      "onscreen": [
+        "#06",
+        "I-HAVE-ADHD",
+        "+5,544"
+      ],
+      "visual": {
+        "layout": "cards",
+        "accent": "yellow",
+        "section": "06 / OUTPUT",
+        "rank": "#06",
+        "name": "I-HAVE-ADHD",
+        "repo": "ayghri/i-have-adhd",
+        "stars": "+5,544",
+        "title": "逼 AI 先给答案，\n别埋在第三段。",
+        "logo": "assets-0731/i-have-adhd/logo.png",
+        "cards": [
+          [
+            "行动优先",
+            "下一步命令放最前"
+          ],
+          [
+            "步骤编号",
+            "多步任务全部编号"
+          ],
+          [
+            "砍客套",
+            "禁止开场白与复述"
+          ]
+        ],
+        "tags": [
+          "10 条硬规则",
+          "CLAUDE CODE / CODEX",
+          "MIT"
+        ],
+        "note": "README 用文字对比 · 以官方规则卡呈现"
+      },
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "mid_reset",
+      "kind": "spoken",
+      "spoken": "前五名开始，主线只有一条：让 Agent 接管更多真实工作。",
+      "onscreen": [
+        "TOP 5",
+        "AGENTS TAKE OVER"
+      ],
+      "visual": {
+        "layout": "reset",
+        "accent": "acid",
+        "section": "TOP 5"
+      },
+      "tail_seconds": 0.35
+    },
+    {
+      "id": "rank_05",
+      "kind": "spoken",
+      "spoken": "第五名 worldmonitor。盯全球新闻和地缘冲突常要开十几个网页，它把五百多个新闻源压进一张三维地球仪，给三十多个国家算不稳定指数，接本地模型免密钥就能跑。",
+      "onscreen": [
+        "#05",
+        "WORLDMONITOR",
+        "+8,681"
+      ],
+      "visual": {
+        "layout": "media",
+        "accent": "blue",
+        "section": "05 / INTEL",
+        "rank": "#05",
+        "name": "WORLDMONITOR",
+        "repo": "koala73/worldmonitor",
+        "stars": "+8,681",
+        "title": "全球情报，\n压进一张地球仪。",
+        "media": {
+          "type": "image",
+          "src": "assets-0731/worldmonitor/dashboard.jpg",
+          "label": "WORLDMONITOR · OFFICIAL DASHBOARD",
+          "pos": "center"
+        },
+        "tags": [
+          "500+ 新闻源",
+          "本地模型免密钥",
+          "AGPL-3.0"
+        ]
+      },
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "rank_04",
+      "kind": "spoken",
+      "spoken": "第四名 ai-agent-book。多数 Agent 教程跑通一个 demo 就算学会，这本开源书把九十多个实验钉在不可变提交号上，还写清楚哪些没做完，全矩阵评估也标成待完成。",
+      "onscreen": [
+        "#04",
+        "AI-AGENT-BOOK",
+        "+8,998"
+      ],
+      "visual": {
+        "layout": "cards",
+        "accent": "orange",
+        "section": "04 / LEARNING",
+        "rank": "#04",
+        "name": "AI-AGENT-BOOK",
+        "repo": "bojieli/ai-agent-book",
+        "stars": "+8,998",
+        "title": "一本敢公开\n未完成清单的书。",
+        "media": {
+          "type": "image",
+          "src": "assets-0731/ai-agent-book/star-history.png",
+          "label": "STAR HISTORY · OFFICIAL",
+          "pos": "center"
+        },
+        "cards": [
+          [
+            "正文",
+            "10 章开源"
+          ],
+          [
+            "实验",
+            "94 个锁定提交号"
+          ],
+          [
+            "语言",
+            "10 种版本"
+          ]
+        ],
+        "tags": [
+          "可复现",
+          "标注待完成实验",
+          "APACHE-2.0"
+        ]
+      },
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "rank_03",
+      "kind": "spoken",
+      "spoken": "第三名 OmniRoute，上周也在榜。这轮它补信任：每个回答带一个头信息告诉你走了哪个供应商，成本如实记账，注入防护默认打开。从能白嫖，到敢审计。",
+      "onscreen": [
+        "#03",
+        "OMNIROUTE",
+        "+9,420"
+      ],
+      "visual": {
+        "layout": "media",
+        "accent": "blue",
+        "section": "03 / GATEWAY",
+        "rank": "#03",
+        "name": "OMNIROUTE",
+        "repo": "diegosouzapw/OmniRoute",
+        "stars": "+9,420",
+        "title": "从能白嫖，\n到敢审计。",
+        "media": {
+          "type": "image",
+          "src": "assets-0731/omniroute/health.png",
+          "label": "OMNIROUTE · OFFICIAL UI",
+          "pos": "top"
+        },
+        "tags": [
+          "路由决策头",
+          "成本如实记账",
+          "MIT"
+        ]
+      },
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "rank_02",
+      "kind": "spoken",
+      "spoken": "第二名 skills。框架帮你管流程，可流程出问题你插不进手。这个仓库把二十多个独立小技能开源，让 Agent 反过来拷问需求、强制测试循环、定期扫描架构腐化，每个都能单独拆开改。",
+      "onscreen": [
+        "#02",
+        "SKILLS",
+        "+12,680"
+      ],
+      "visual": {
+        "layout": "cards",
+        "accent": "yellow",
+        "section": "02 / SKILLS",
+        "rank": "#02",
+        "name": "SKILLS",
+        "repo": "mattpocock/skills",
+        "stars": "+12,680",
+        "title": "20 多个独立技能，\n随手拆开改。",
+        "media": {
+          "type": "image",
+          "src": "assets-0731/skills/banner.png",
+          "label": "SKILLS · OFFICIAL BANNER",
+          "pos": "center",
+          "fit": "contain"
+        },
+        "cards": [
+          [
+            "grill-me",
+            "反过来拷问需求"
+          ],
+          [
+            "tdd",
+            "强制测试循环"
+          ],
+          [
+            "improve-arch",
+            "扫描架构腐化"
+          ]
+        ],
+        "tags": [
+          "小而可组合",
+          "多模型可用",
+          "MIT"
+        ]
+      },
+      "tail_seconds": 0.3
+    },
+    {
+      "id": "rank_01",
+      "kind": "spoken",
+      "spoken": "第一名 buzz，来自 Block。团队开着七个标签页互相不认，接进 Agent 更是各管各的。它把消息、补丁、评审、工作流变成同一条签名事件日志，Agent 拿密钥像同事一样进频道干活。",
+      "onscreen": [
+        "#01",
+        "BUZZ",
+        "+13,317"
+      ],
+      "visual": {
+        "layout": "media",
+        "accent": "acid",
+        "section": "01 / WINNER",
+        "rank": "#01",
+        "name": "BUZZ",
+        "repo": "block/buzz",
+        "stars": "+13,317",
+        "title": "人和 Agent，\n同一个工作区。",
+        "media": {
+          "type": "image",
+          "src": "assets-0731/buzz/channel-thread.png",
+          "label": "BUZZ · OFFICIAL UI",
+          "pos": "top"
+        },
+        "tags": [
+          "签名事件日志",
+          "AGENT 是成员",
+          "APACHE-2.0"
+        ]
+      },
+      "tail_seconds": 0.4
+    },
+    {
+      "id": "outro",
+      "kind": "spoken",
+      "spoken": "这一周十个项目，主线是 Agent 从写代码走向接管完整流程。下周我挑一个完整上手测一遍，你想先看哪个？",
+      "onscreen": [
+        "THIS WEEK",
+        "10 PROJECTS",
+        "NEXT WEEK · REAL TEST",
+        "你想先看哪个？"
+      ],
+      "visual": {
+        "layout": "outro",
+        "accent": "acid",
+        "section": "OUTRO / NEXT TEST"
+      },
+      "tail_seconds": 0.8
+    }
+  ]
+}

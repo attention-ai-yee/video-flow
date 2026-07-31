@@ -3,6 +3,7 @@ import {Composition} from 'remotion';
 import timeline from './generated/pilot-timeline.json';
 import {fullDurationInFrames, GitHubWeeklyV2Full} from './v2-full';
 import {GitHubWeeklyV2Pilot} from './v2-pilot';
+import {GitHubWeeklyV2Weekly, weeklyDurationInFrames} from './v2-weekly';
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -19,6 +20,14 @@ export const RemotionRoot: React.FC = () => {
         id="GitHubWeeklyV2Full"
         component={GitHubWeeklyV2Full}
         durationInFrames={fullDurationInFrames}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="GitHubWeeklyV2Weekly"
+        component={GitHubWeeklyV2Weekly}
+        durationInFrames={weeklyDurationInFrames}
         fps={30}
         width={1080}
         height={1920}

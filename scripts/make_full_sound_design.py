@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 import math
 from pathlib import Path
@@ -39,7 +40,11 @@ def soft_saw(t: np.ndarray, freq: float) -> np.ndarray:
 
 
 def main() -> None:
-    timeline = json.loads(TIMELINE.read_text(encoding="utf-8"))
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--timeline", type=Path, default=TIMELINE)
+    parser.add_argument("--out-name", default="full-bed.wav")
+    args = parser.parse_args()
+    timeline = json.loads(args.timeline.read_text(encoding="utf-8"))
     first_spoken = next(item for item in timeline["segments"] if item["kind"] == "spoken")
     offset = first_spoken["startFrame"] / timeline["fps"]
     total = timeline["durationInFrames"] / timeline["fps"]
@@ -95,8 +100,8 @@ def main() -> None:
 
     fade = np.minimum(1, t / 0.8) * np.minimum(1, (duration - t) / 1.4)
     music *= np.clip(fade, 0, 1)[:, None]
-    write_wav(OUT / "full-bed.wav", music)
-    print(f"full sound bed: offset={offset:.2f}s duration={duration:.2f}s")
+    write_wav(OUT / args.out_name, music)
+    print(f"sound bed: {args.out_name} offset={offset:.2f}s duration={duration:.2f}s")
 
 
 if __name__ == "__main__":

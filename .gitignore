@@ -15,6 +15,7 @@ dist/
 assets/avatars/
 remotion/node_modules/
 remotion/public/assets/
+remotion/public/assets-*/
 remotion/public/audio/
 remotion/src/generated/*
 !remotion/src/generated/pilot-timeline.json
