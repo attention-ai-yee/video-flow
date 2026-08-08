@@ -228,6 +228,43 @@ const RankTag: React.FC<{rank: string; stars: string; color: string}> = ({
   );
 };
 
+const RepoName: React.FC<{repo: string; accent: string}> = ({repo, accent}) => {
+  const frame = useCurrentFrame();
+  const bounce = spring({
+    frame,
+    fps: timeline.fps,
+    config: {damping: 16, stiffness: 180, mass: 0.8},
+  });
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        left: 55,
+        top: 214,
+        display: 'flex',
+        alignItems: 'center',
+        gap: 14,
+        opacity: bounce,
+        transform: `translateX(${(1 - bounce) * -45}px)`,
+      }}
+    >
+      <span style={{width: 16, height: 16, background: accent, display: 'inline-block'}} />
+      <span
+        style={{
+          fontFamily: uiFont,
+          fontSize: 34,
+          fontWeight: 900,
+          letterSpacing: 1.5,
+          color: accent,
+          textShadow: '0 3px 20px rgba(0,0,0,.65)',
+        }}
+      >
+        {repo}
+      </span>
+    </div>
+  );
+};
+
 const Window: React.FC<{
   children: React.ReactNode;
   label: string;
@@ -322,7 +359,7 @@ const TitleLines: React.FC<{
   reveal: number;
   size?: number;
   top?: number;
-}> = ({text, reveal, size = 66, top = 232}) => (
+}> = ({text, reveal, size = 66, top = 300}) => (
   <div
     style={{
       position: 'absolute',
@@ -403,8 +440,9 @@ const MediaScene: React.FC<{segment: WeeklySegment}> = ({segment}) => {
           background: `radial-gradient(circle at 84% 16%, ${accent}22, transparent 38%), radial-gradient(circle at 8% 82%, rgba(77,199,255,.1), transparent 42%)`,
         }}
       />
-      <FrameChrome section={v.section ?? ''} accent={accent} source={v.repo} />
+      <FrameChrome section={v.section ?? ''} accent={accent} />
       <RankTag rank={v.rank ?? ''} stars={v.stars ?? ''} color={accent} />
+      <RepoName repo={v.repo ?? v.name ?? ''} accent={accent} />
       <TitleLines text={v.title ?? ''} reveal={reveal} />
       <div
         style={{
@@ -465,8 +503,9 @@ const CardsScene: React.FC<{segment: WeeklySegment}> = ({segment}) => {
           background: `radial-gradient(circle at 82% 14%, ${accent}20, transparent 40%)`,
         }}
       />
-      <FrameChrome section={v.section ?? ''} accent={accent} source={v.repo} />
+      <FrameChrome section={v.section ?? ''} accent={accent} />
       <RankTag rank={v.rank ?? ''} stars={v.stars ?? ''} color={accent} />
+      <RepoName repo={v.repo ?? v.name ?? ''} accent={accent} />
       <TitleLines text={v.title ?? ''} reveal={reveal} />
       {v.logo ? (
         <div
